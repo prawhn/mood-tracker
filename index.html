@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+    	<meta charset="utf-8">
+    	<meta name="description" content="Your description goes here">
+    	<meta name="keywords" content="one, two, three">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&display=swap" rel="stylesheet">
+		
+		<title>mood tracker</title>
+
+		<!-- external CSS link -->
+		<link rel="stylesheet" href="css/normalize.css">
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<header>
+            <h1>mood <span class="highlightWord">tracker</span></h1>
+        </header>
+        <section>
+            <h3>how do you <span class="highlightWord">feel</span> today?</h3>
+            <div class="mood-options">
+                <button class="mood-btn" data-mood="happy">😊</button>
+                <button class="mood-btn" data-mood="neutral">😐</button>
+                <button class="mood-btn" data-mood="sad">😢</button>
+                <button class="mood-btn" data-mood="angry">😤</button>
+                <button class="mood-btn" data-mood="anxious">😟</button>
+            </div>
+			<div>
+            	<h3>notes</h3>
+            	<textarea id="note-input" rows="6" cols="46" placeholder="what's on your mind?"></textarea>
+            	<button class="log-btn">log mood</button>
+			</div>
+        </section>
+		<h3>how you felt</h3>
+        <section id="journalLog">
+        </section>
+		<script type="text/javascript" src="js/main.js"></script>
+	</body>
+</html>
